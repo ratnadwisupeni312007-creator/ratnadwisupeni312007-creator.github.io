@@ -1,0 +1,26 @@
+body { 
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 50px;
+}
+
+h1 {
+    color: #73e650;
+}
+
+h2 {
+    color: #796fff;
+}   
+p {
+    font-size: 18px;
+    color: #f42fe6;
+}
+.higlight {
+    background-color: #ffff00;
+    padding: 30px;
+    
+}
+
+img {
+    border-radius: 50%;
+}
